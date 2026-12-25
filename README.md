@@ -1,6 +1,6 @@
 # Stock Market Simulation App
 
-A real-time stock market simulation app built with Flutter following clean architecture principles.
+A stock trading simulator built with Flutter. Prices come from a small mock server in this repository, so no real market data or money is involved.
 
 ## Features
 
@@ -35,16 +35,6 @@ lib/
     ├── pages/          # UI screens
     └── widgets/        # Reusable UI components
 ```
-
-## Clean Code Principles Applied
-
-1. **UI as Dumb Layer**: UI only renders state and forwards actions
-2. **Unidirectional Data Flow**: User Action → BLoC → State → UI
-3. **State Management**: Explicit handling of loading, success, error, empty states
-4. **Separated Models**: API → Domain → UI model layers
-5. **Offline-First**: Cached data with retry mechanisms
-6. **Lifecycle Aware**: Proper handling of app pause/resume
-7. **Performance Optimized**: Non-blocking operations, efficient list rendering
 
 ## Complete Feature List
 
@@ -119,7 +109,11 @@ lib/
 
 ### Installation
 
-1. Clone the repository
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/mmahmood233/stock-market.git
+   cd stock-market
+   ```
 2. Install dependencies:
    ```bash
    flutter pub get
@@ -128,6 +122,7 @@ lib/
 3. Start the mock stock server:
    ```bash
    cd server
+   npm install
    npm start
    ```
 
@@ -150,20 +145,6 @@ lib/
 5. **Track Wallet**: Monitor your holdings and profit/loss
 6. **Sell Stocks**: Sell shares when ready
 7. **View History**: Check all your transactions
-
-## Project Phases
-
-- [x] Phase 1: Project setup and architecture ✅
-- [x] Phase 2: Core models and data layer ✅
-- [x] Phase 3: State management (BLoC) ✅
-- [x] Phase 4: Authentication ✅
-- [x] Phase 5: Stock list with real-time updates ✅
-- [x] Phase 6: Wallet functionality ✅
-- [x] Phase 7: Stock details and charts ✅
-- [x] Phase 8: Trading functionality ✅
-- [x] Phase 9: Polish and testing ✅
-
-**🎉 PROJECT COMPLETE - All phases implemented!**
 
 ## Dependencies
 
