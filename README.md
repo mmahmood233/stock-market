@@ -2,6 +2,11 @@
 
 A stock trading simulator built with Flutter. Prices come from a small mock server in this repository, so no real market data or money is involved.
 
+<p>
+  <img src="docs/screenshots/market.png" alt="List of 20 stocks with live prices" width="260">
+  <img src="docs/screenshots/stock.png" alt="Price and market data for one stock" width="260">
+</p>
+
 ## Features
 
 - **Authentication**: Login/Signup with user account management
